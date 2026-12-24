@@ -5,8 +5,6 @@
 [![MCU](https://img.shields.io/badge/MCU-ESP32--S3--WROOM--1-10100F?style=flat-square)](https://www.espressif.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-75080E?style=flat-square)](./LICENSE)
 
-**Designed & Documented by:** [Ojas Ranjan](https://ojasranjan.vercel.app)
-
 ![NexCore ESP32-S3 Motion Black Box PCB Showcase](./docs/nexcore-showcase-mockup.png)
 
 ---

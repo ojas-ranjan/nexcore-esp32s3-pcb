@@ -1,0 +1,25 @@
+﻿Project Title: 		ESP32-S3 Motion Black Box - USB Layout Revision
+Borard Title: 		Board1
+PCB Title: 		PCB2
+Time: 		2026-12-24 15:53:03
+
+Borard Size: 		70.866mm x 65.659mm
+Board Area: 		4649.524mm^2
+Copper Areas: 		Top Layer 661.998mm^2 Utilization 14.238%
+ 		Bottom Layer 0.000mm^2 Utilization 0.000%
+Exposed Copper Area: 		Total 108.400mm^2 Utilization 1.166%
+Layers: 		Total 22, Copper 2
+
+Devices: 		21
+Footprints: 		15
+Components: 		Total 44,Top Layer 44,Bottom Layer 0
+Pads: 		Total 211, Top Side Table Stick 207,Bottom Side Table Stick 0,Metallized Hole 4, Nonmetallic Hole 0
+Nets: 		Total 25, Unrouted 0
+Test Point: 		Nets Total 25, Has Testpoint Nets 0, Testpoint Coverage 0%
+ 		Total 0, Top Side Testpoints 0, Bottom Side Testpoints 0
+
+Slot Region: 		4
+Vias: 		Total 53, Through Vias 53, Blind Or Buried Vais 0
+CopperAreas: 		1
+Length of Tracks: 		1814.516mm
+
